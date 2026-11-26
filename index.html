@@ -12,10 +12,8 @@
     <div class="container header-inner">
       <a class="wordmark" href="#top">Rucos <span>/ project proposal</span></a>
       <nav aria-label="Proposal sections">
-        <a href="#questions">Questions</a>
-        <a href="#audience">Audience</a>
-        <a href="#datasets">Datasets</a>
-        <a href="#visualizations">Visualizations</a>
+        <a href="#introduction">Introduction</a>
+        <a href="#comparing">Comparisons</a>
       </nav>
     </div>
   </header>
@@ -27,11 +25,13 @@
       <p class="members"><strong>RUCOS</strong><br>Nicolò Calandra · Marco Fasoli · Giulio Venturini</p>
     </header>
 
-    <section id="questions">
-      <div class="section-title"><span>01</span><h2>Main question and supporting questions</h2></div>
+    <section id="introduction">
+      <div class="section-title"><span>01</span><h2>Introduction</h2></div>
       <div class="section-content">
+        <p>Most students now use generative AI. With two experiments and two surveys, we ask what this does to their learning. The project is for students, teachers and parents, and for the schools and universities that set AI rules.</p>
+        <h3>Aim</h3>
         <p class="main-question">Does generative AI help students learn, or does it only help them finish the task in front of them?</p>
-        <h3>Supporting questions</h3>
+        <h3>Questions</h3>
         <ol class="questions">
           <li>How widespread is AI use among students today, and what do they use it for?</li>
           <li>What happens to performance while students have AI, and what happens once it is taken away?</li>
@@ -39,55 +39,187 @@
           <li>Do students notice the effect on their own learning, or do they overestimate what they have learned?</li>
           <li>How are students and institutions responding, from perceived benefits and worries about skill erosion to changes in assessment?</li>
         </ol>
-      </div>
-    </section>
-
-    <section id="audience">
-      <div class="section-title"><span>02</span><h2>Intended audience</h2></div>
-      <div class="section-content">
-        <p>Our primary audience is <strong>students, teachers and parents</strong>: people who make daily decisions about AI and study, often without a technical background. We want each chart to be easy to read, with one clear message and plain-language annotations.</p>
-        <p>Our secondary audience is <strong>school and university decision-makers</strong> who set AI policies and choose which tools to provide.</p>
-      </div>
-    </section>
-
-    <section id="datasets">
-      <div class="section-title"><span>03</span><h2>Datasets</h2></div>
-      <div class="section-content">
-        <p>We will use four datasets. The experiments are the basis for claims about learning outcomes; the surveys tell us about reported use and attitudes.</p>
-        <div class="dataset-list">
-          <article class="dataset"><div><p class="tag">Experiment · PNAS 2025</p><h3>Bastani et al.</h3><p class="dataset-name">Generative AI without guardrails can harm learning</p><a class="dataset-link" href="https://github.com/obastani/GenAICanHarmLearning">Data and code ↗</a></div><div><p>A field experiment with nearly 1,000 high school maths students in Turkey. Students were assigned to a ChatGPT-style chatbot (GPT Base), a hint-only tutor (GPT Tutor), or a control group without AI.</p><p>Compared with the control group, GPT Base scored 48% higher during practice and 17% lower on a later exam without AI. GPT Tutor scored 127% higher in practice and about the same on the exam. Anonymised student-level data, code and tutor conversations are public.</p></div></article>
-          <article class="dataset"><div><p class="tag">Experiment · Scientific Reports 2025</p><h3>Kestin et al.</h3><p class="dataset-name">AI tutoring outperforms in-class active learning</p><a class="dataset-link" href="https://github.com/HarvardAITutor/Study-Data-v4">Study data ↗</a></div><div><p>A randomised crossover trial with 194 Harvard undergraduates in introductory physics, comparing a purpose-built AI tutor with an instructor-led active learning class.</p><p>The reported median post-test score was 4.5 with the AI tutor and 3.5 in class; median time on task was 49 minutes for the tutor, compared with a fixed 60-minute class. The public data include scores, ratings and time on task.</p></div></article>
-          <article class="dataset"><div><p class="tag">Survey · 2026</p><h3>Pew Research Center</h3><p class="dataset-name">How Teens Use and View AI</p><a class="dataset-link" href="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/02/PI_2026.02.24_Teens-and-AI_TOPLINE.pdf">Survey topline ↗</a></div><div><p>A survey of 1,458 US teens aged 13–17 and their parents, conducted from 25 September to 9 October 2025. It provides published results on AI use among teenagers.</p><p>In the survey, 64% of teens had used AI chatbots and 54% used them for schoolwork. Reported uses included researching a topic (48%) and solving maths problems (43%).</p></div></article>
-          <article class="dataset"><div><p class="tag">Survey · 2026</p><h3>HEPI</h3><p class="dataset-name">Student Generative AI Survey</p><a class="dataset-link" href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">Report and data tables ↗</a></div><div><p>A survey of 1,054 full-time UK undergraduates, conducted in December 2025, with weighted data tables available to download.</p><p>It covers reported use, benefits, concerns and institutional support: 95% use AI in some way and 94% use it for assessed work. It also provides a possible trend: reported use of AI-generated text in assessed work rose from 3% in 2024 to 8% in 2025 and 12% in 2026.</p></div></article>
-        </div>
-        <p class="note"><strong>Keeping populations separate.</strong> The sources cover Turkish high school students, US undergraduates, US teens and UK undergraduates. We will present them side by side without merging them.</p>
-      </div>
-    </section>
-
-    <section id="visualizations">
-      <div class="section-title"><span>04</span><h2>Visualization ideas and data concerns</h2></div>
-      <div class="section-content">
-        <h3>Storyline and proposed views</h3>
-        <p>We plan to tell the story through five views, combining related ideas from the original proposal.</p>
-        <ol class="view-list">
-          <li><div><h4>How students use AI</h4><p>Separate panels for AI use among teens and undergraduates, followed by bars showing what they use it for. Where survey wording is comparable, a small trend will show the use of AI-generated text in assessed work from 2024 to 2026.</p><span>Pew · HEPI</span></div></li>
-          <li><div><h4>With AI, and without it</h4><p>Compare practice results for the three groups with their later exam results without AI. This is the central view: it will show both the immediate performance gains and what happens when AI is taken away.</p><span>Bastani et al.</span></div></li>
-          <li><div><h4>Does the design of the tool matter?</h4><p>Compare GPT Base and GPT Tutor, with examples of answer-giving and hint-giving replies. We also plan to explore requests for answers in their conversations and students’ perceived versus measured learning, if the available variables support it.</p><span>Bastani et al.</span></div></li>
-          <li><div><h4>Learning with an AI tutor</h4><p>Show pre- and post-test distributions for the AI tutor and active learning class, alongside time on task and learning gain. This experiment offers a separate perspective on a tutor designed around teaching practice.</p><span>Kestin et al.</span></div></li>
-          <li><div><h4>What students think</h4><p>Use diverging bars to explore reported benefits, worries about skills and views on institutional support.</p><span>HEPI</span></div></li>
-        </ol>
-        <h3 class="concerns-heading">Concerns about data availability</h3>
-        <ul class="concerns">
-          <li><strong>Experiment data.</strong> Student-level data is public for both experiments, but we still need to explore the PNAS repository and confirm its variable definitions.</li>
-          <li><strong>Harvard data.</strong> The file has 316 student-session rows for 194 students and nine variables. It has no demographics or prior-achievement covariates, and not every student has a row for both conditions.</li>
-          <li><strong>Different experiments.</strong> The PNAS study compares AI with no AI and tests students without AI; the Harvard study compares a tutor with an active-learning class using a short-term post-test. We will keep them separate and use their own scales.</li>
-          <li><strong>Pew data.</strong> We have found published tables, but not a public respondent-level file, so those charts will use topline percentages.</li>
-          <li><strong>HEPI trends.</strong> Earlier survey waves are needed for trends, and question wording may have changed between years.</li>
-          <li><strong>Self-report and measurement.</strong> Surveys record what students say; experiments record outcomes. Each chart will make this distinction clear.</li>
+        <h3>Datasets</h3>
+        <ul class="datasets-brief">
+          <li><strong>Bastani et al.</strong> <span class="tag">Experiment · PNAS 2025</span><br>About 1,000 high school maths students in Turkey practised with one of two GPT-4 tutors or without AI, then all took an exam without AI. <em>GPT Base</em> works like ChatGPT; <em>GPT Tutor</em> gives hints instead of answers and knows the teachers’ solutions. <a class="dataset-link" href="https://github.com/obastani/GenAICanHarmLearning">Data ↗</a></li>
+          <li><strong>Kestin et al.</strong> <span class="tag">Experiment · Scientific Reports 2025</span><br>194 Harvard physics undergraduates, each taught one lesson by an AI tutor and one in an active-learning class. <a class="dataset-link" href="https://github.com/HarvardAITutor/Study-Data-v4">Data ↗</a></li>
+          <li><strong>Pew Research Center</strong> <span class="tag">Survey · 2026</span><br>1,458 US teens aged 13–17, surveyed in autumn 2025 on how they use and view AI. <a class="dataset-link" href="https://www.pewresearch.org/wp-content/uploads/sites/20/2026/02/PI_2026.02.24_Teens-and-AI_TOPLINE.pdf">Topline ↗</a></li>
+          <li><strong>HEPI</strong> <span class="tag">Survey · 2026</span><br>1,054 UK full-time undergraduates, surveyed in December 2025 on their use of AI; earlier waves from 2024 and 2025. <a class="dataset-link" href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">Data tables ↗</a></li>
         </ul>
+        <p class="note">The experiments measure learning; the surveys report use and attitudes. The four populations are shown side by side, never merged.</p>
+      </div>
+    </section>
+
+    <section id="comparing">
+      <div class="section-title"><span>02</span><h2>Comparing categories</h2></div>
+      <div class="section-content">
+        <p class="section-subtitle">Who uses AI, what for, and what happens to learning</p>
+        <p>Each chart compares categories: groups of students, uses of AI, or kinds of AI tool, following our five questions in order. The label above each chart says whether its numbers are <strong>self-reported</strong> (survey answers and ratings) or <strong>measured</strong> (test scores from an experiment). Hover over or tab to a mark for details; each chart has a data table below it.</p>
+
+        <nav class="q-rail" aria-label="Jump to a question">
+          <p class="q-rail-head">Questions</p>
+          <div class="q-rail-list">
+            <span class="q-rail-track" aria-hidden="true"><span class="q-rail-fill"></span></span>
+            <ol>
+              <li><a href="#q1"><span class="q-rail-dot">1</span><span class="q-rail-label">Who uses AI, and for what</span></a></li>
+              <li><a href="#q2"><span class="q-rail-dot">2</span><span class="q-rail-label">Scores with and without AI</span></a></li>
+              <li><a href="#q3"><span class="q-rail-dot">3</span><span class="q-rail-label">Does tool design matter?</span></a></li>
+              <li><a href="#q4"><span class="q-rail-dot">4</span><span class="q-rail-label">Do students notice?</span></a></li>
+              <li><a href="#q5"><span class="q-rail-dot">5</span><span class="q-rail-label">How students respond</span></a></li>
+            </ol>
+          </div>
+        </nav>
+
+        <div class="chart-list">
+          <div class="q-head" id="q1">
+            <p class="q-num">Question 1</p>
+            <h3 class="q-title">How widespread is AI use among students today, and what do they use it for?</h3>
+            <p class="q-intro">Two separate surveys: US teens (Pew) and UK undergraduates (HEPI).</p>
+          </div>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Schoolwork is teens’ second most common use of AI chatbots</h3>
+            <p class="chart-sub">Share of US teens who use AI chatbots (n&nbsp;=&nbsp;894) who have ever used them for each purpose.</p>
+            <div class="chart-body" data-chart="bar"></div>
+            <figcaption class="chart-source">Source: Pew Research Center, US teens aged 13–17, autumn 2025.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Most students use AI, at school and at university</h3>
+            <p class="chart-sub">Each cell is 100 people; filled squares are those who answered yes. The two surveys asked different questions, so compare within a group, not across.</p>
+            <div class="chart-body" data-chart="waffle"></div>
+            <figcaption class="chart-source">Sources: Pew Research Center, US teens aged 13–17 (n&nbsp;=&nbsp;1,458), autumn 2025; HEPI Student Generative AI Survey 2026, UK full-time undergraduates (n&nbsp;=&nbsp;1,054), December 2025.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Arts and humanities students use AI least for most purposes; STEM leads on coding</h3>
+            <p class="chart-sub">Share of UK undergraduates who used AI for each purpose this academic year, by subject area (2026). Rows are sorted by the “All students” column; darker cells mean more students.</p>
+            <div class="chart-body is-scroll" data-chart="heatmap"></div>
+            <figcaption class="chart-source">Source: HEPI Student Generative AI Survey 2026 (n&nbsp;=&nbsp;1,054). “Something else” and “None of the above” are not shown. Arts and humanities is the smallest group (about 90 students).</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Only 1 in 10 US teens does most schoolwork with AI chatbots</h3>
+            <p class="chart-sub">Each circle is a group of US teens, drawn inside the larger group it belongs to; its area is proportional to its share of all teens. Hover over a list entry to find its circle.</p>
+            <div class="chart-body" data-chart="pack"></div>
+            <figcaption class="chart-source">Source: Pew Research Center, US teens aged 13–17 (n&nbsp;=&nbsp;1,458), autumn 2025.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+
+          <div class="q-head" id="q2">
+            <p class="q-num">Question 2</p>
+            <h3 class="q-title">What happens to performance while students have AI, and what happens once it is taken away?</h3>
+            <p class="q-intro">A field experiment with about 1,000 high school maths students in Turkey (Bastani et al.).</p>
+          </div>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Experiment · measured</span></p>
+            <h3 class="chart-title">AI boosted practice scores, but not exam scores</h3>
+            <p class="chart-sub">Average score in practice sessions, where two groups had an AI tutor, and in the exam that followed, taken by everyone without AI. 839 students; honours classes excluded, as in the paper.</p>
+            <dl class="chart-defs">
+              <dt><span class="cc-swatch" style="background:#bcb8ac"></span>No AI</dt><dd>Practised without AI.</dd>
+              <dt><span class="cc-swatch" style="background:#d0832a"></span>GPT Base</dt><dd>A GPT-4 chat window like ChatGPT, prompted only to act as a tutor and help the student solve the problem.</dd>
+              <dt><span class="cc-swatch" style="background:#0f6a50"></span>GPT Tutor</dt><dd>The same chat window, prompted to give hints instead of the answer, and given the teachers’ solutions and common student mistakes.</dd>
+            </dl>
+            <div class="chart-body" data-chart="grouped"></div>
+            <figcaption class="chart-source">Source: Bastani et al., PNAS 2025. Bars are raw averages. The paper’s adjusted estimates against No AI: GPT Base +48% in practice, −17% on the exam; GPT Tutor +127% in practice, −1% on the exam (not statistically significant).</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <div class="q-head" id="q3">
+            <p class="q-num">Question 3</p>
+            <h3 class="q-title">Does the design of the tool matter? How does a plain chatbot compare with a tutor that gives hints instead of answers?</h3>
+            <p class="q-intro">Question 2 compared the two chatbots. Here, a second study (Kestin et al., Harvard physics) compares an AI tutor built on good teaching practice with an active-learning class.</p>
+          </div>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Experiment · self-reported ratings</span></p>
+            <h3 class="chart-title">The AI tutor left students more engaged and motivated than class</h3>
+            <p class="chart-sub">After each lesson, students rated four statements from 1 (strongly disagree) to 5 (strongly agree). Each student had one lesson of each kind, in consecutive weeks (ratings: class n&nbsp;=&nbsp;173, AI tutor n&nbsp;=&nbsp;140).</p>
+            <dl class="chart-defs">
+              <dt>Active-learning class</dt><dd>A 60-minute in-person lesson: students solve a worksheet of problems with classmates (peer instruction), then the instructor gives feedback.</dd>
+              <dt>AI tutor</dt><dd>The same introduction and worksheet, done at home with a GPT-4 tutor that guides students step by step without giving away full solutions.</dd>
+            </dl>
+            <div class="chart-body" data-chart="stacked100"></div>
+            <figcaption class="chart-source">Source: Kestin et al., Scientific Reports 2025. Only the engagement and motivation differences are statistically significant.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+
+
+          <div class="q-head" id="q4">
+            <p class="q-num">Question 4</p>
+            <h3 class="q-title">Do students notice the effect on their own learning, or do they overestimate what they have learned?</h3>
+            <p class="q-intro">Back to the Turkish experiment: after the exam, students rated how well they thought they had done.</p>
+          </div>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Experiment · self-reported vs measured</span></p>
+            <h3 class="chart-title">GPT Base students scored 17% lower but did not notice</h3>
+            <p class="chart-sub">Each group compared with the No AI group: how well students thought they did on the exam, and how well they actually did.</p>
+            <div class="chart-body" data-chart="diverging"></div>
+            <figcaption class="chart-source">Source: Bastani et al., PNAS 2025 (2,594 ratings). Adjusted for previous grades, teacher, session, grader and year, as in the paper. Statistically significant: the GPT Base exam drop and the GPT Tutor self-rating rise.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <div class="q-head" id="q5">
+            <p class="q-num">Question 5</p>
+            <h3 class="q-title">How are students and institutions responding, from perceived benefits and worries about skill erosion to changes in assessment?</h3>
+            <p class="q-intro">UK undergraduates, HEPI survey 2026.</p>
+          </div>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">What students do with AI matches what they find acceptable</h3>
+            <p class="chart-sub">Share of UK undergraduates who have done each thing when preparing assessed work, and share who find it acceptable (2026). 12% have put AI-generated text directly into assessed work.</p>
+            <div class="chart-body" data-chart="dumbbell"></div>
+            <figcaption class="chart-source">Source: HEPI Student Generative AI Survey 2026 (n&nbsp;=&nbsp;1,054). Where use exceeds acceptability, the gap is within the margin of error (±3 points).</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Arts and humanities students doubt AI work would get a good grade</h3>
+            <p class="chart-sub">“Content created by generative AI would get a good grade in my subject”, UK undergraduates by subject area (2026). One panel per answer, from strongly disagree to strongly agree, all on the same scale.</p>
+            <div class="chart-body is-scroll" data-chart="smallmult"></div>
+            <figcaption class="chart-source">Source: HEPI Student Generative AI Survey 2026. “Don’t know” answers (0–3%) are not shown. Arts and humanities is the smallest group (about 90 students).</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Almost half of students say AI improved their experience</h3>
+            <p class="chart-sub">“Overall, how do you believe the use of generative AI has impacted your student experience?” UK undergraduates, 2026 (n&nbsp;=&nbsp;1,054).</p>
+            <div class="chart-body" data-chart="pie"></div>
+            <figcaption class="chart-source">Source: HEPI Student Generative AI Survey 2026. Five answers grouped into three; hover over a slice for the breakdown.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+          <figure class="chart">
+            <p class="chart-meta"><span class="chart-kind">Survey · self-reported</span></p>
+            <h3 class="chart-title">Students use AI for better, faster work; 1 in 5 to learn more</h3>
+            <p class="chart-sub">Reasons that make UK undergraduates more likely to use AI for their studies (2026). Wedge area is proportional to the share of students; numbers match the list.</p>
+            <div class="chart-body" data-chart="polar"></div>
+            <figcaption class="chart-source">Source: HEPI Student Generative AI Survey 2026 (n&nbsp;=&nbsp;1,054). Several answers allowed; “Something else” and “Nothing: I have no interest in using AI tools” (6%) are not shown.</figcaption>
+            <details class="chart-table"><summary>Data table</summary></details>
+          </figure>
+
+        </div>
       </div>
     </section>
   </main>
   <footer><div class="container footer-inner"><span>RUCOS · Project proposal</span><div><a href="first_submission.pdf">First submission ↗</a><a href="https://github.com/Faasol/DV-website">GitHub ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="data/comparing-categories.js"></script>
+  <script src="js/comparing-categories.js"></script>
+  <script src="js/question-nav.js"></script>
 </body>
 </html>
