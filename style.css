@@ -154,3 +154,40 @@ svg.cc-hit:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .q-rail a[aria-current] .q-rail-dot{transform:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.q-rail,.q-rail *{transition:none!important}}
+
+/* bump chart: pinned scrollytelling (after Bloomberg, "What's Really Warming the World?") */
+.td-pin-track{position:relative}
+.td-pin-track.is-pinned>.td-pin{position:sticky;background:var(--paper)}
+.td-story{display:grid;justify-items:center;text-align:center;margin:4px 0 14px}
+.td-story-step{grid-area:1/1;max-width:560px;opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+.td-story-step.is-on{opacity:1;transform:none}
+.td-story-title{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.3rem,2.4vw,1.65rem);line-height:1.2;margin:0 0 6px}
+.td-story-text{font-size:.92rem;line-height:1.5;color:var(--muted);margin:0}
+.td-story-dots{display:flex;gap:10px;margin-top:12px}
+.td-story-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer;transition:background .25s,transform .25s}
+.td-story-dots button:hover{background:#b9c2b6}
+.td-story-dots button.is-on{background:var(--ink);transform:scale(1.35)}
+.td-story-dots button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.td-story-step{transition:none}.td-story-dots{display:none}}
+
+/* chart sources: short by default, full details on click */
+.source-details summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;font-weight:600;color:var(--muted);border-radius:4px}
+.source-details summary::-webkit-details-marker{display:none}
+.source-details summary::after{content:"";width:5px;height:5px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .2s}
+.source-details[open] summary::after{transform:rotate(45deg)}
+.source-details summary:hover{color:var(--ink)}
+.source-details summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.source-details p{margin:4px 0 0}
+
+/* side navigation across all sections: section entries stand out from questions */
+section{scroll-margin-top:16px}
+.q-rail ol{gap:10px}
+.q-rail li.q-rail-section:not(:first-child){margin-top:10px}
+.q-rail-section .q-rail-dot{border-radius:6px;font-size:.55rem;letter-spacing:.02em}
+.q-rail-section .q-rail-label{text-transform:uppercase;letter-spacing:.1em;font-size:.6rem;font-weight:700}
+@media (max-width:700px){
+.q-rail ol{gap:4px}
+.q-rail li.q-rail-section:not(:first-child){margin-top:0;margin-left:6px}
+.q-rail-dot{width:24px;height:24px;font-size:.66rem}
+.q-rail-section .q-rail-dot{font-size:.55rem}
+}

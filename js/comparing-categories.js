@@ -533,7 +533,7 @@
       { key: "practice", label: "Practice session", adj: "adjPractice" },
       { key: "exam", label: "Exam, without AI", adj: "adjExam" },
     ];
-    const m = { top: 36, right: 4, bottom: 44, left: 40 };
+    const m = { top: 20, right: 4, bottom: 44, left: 58 };
     const H = 312;
     const y = d3.scaleLinear([0, 80], [H - m.bottom, m.top]);
     // Full width; the bars inside a cluster keep a fixed width and spacing.
@@ -543,7 +543,8 @@
     const clusterCentre = (pi) => m.left + half * pi + half / 2;
     const svg = svgIn(el, W, H);
     gridY(svg, y, [0, 20, 40, 60, 80], m.left, W - m.right);
-    axisTitle(svg, "Average score", 0, 2, W, "start");
+    svg.append("text").attr("class", "cc-axis-title").attr("text-anchor", "middle").attr("dy", "0.35em")
+      .attr("transform", `translate(8,${(y(80) + y(0)) / 2}) rotate(-90)`).text("Average score");
     const base = data.find((d) => d.arm === "No AI");
     const cells = phases.flatMap((p, pi) => data.map((d, ai) => ({ phase: p, pi, ai, arm: d.arm, value: d[p.key], d, i: pi * 3 + ai })));
     const g = svg.append("g").selectAll("g").data(cells).join("g")
@@ -867,6 +868,13 @@
     });
     checkVisible();
   }
+
+  // Shared with js/time-distributions.js, which adds its charts and tables
+  // here and calls renderAll() again: one palette, tooltip and render loop.
+  window.CC_KIT = {
+    P, ARM, ARM_TINT, pct, signed, textOn, hbarPath, vbarPath, wrap, axisTitle, svgIn,
+    grow, tip, legend, linkLegendItem, gridX, gridY, charts, tables, renderAll,
+  };
 
   renderAll();
   let scrollTimer = null;
