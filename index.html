@@ -6,6 +6,7 @@
   <meta name="description" content="Project proposal: how AI is reshaping the way students learn.">
   <title>How is generative AI affecting students&#39; learning, reasoning, and critical-thinking skills? | Project Proposal</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="wildchat.css">
 </head>
 <body>
   <header class="site-header">
@@ -36,6 +37,7 @@
         <li><a href="#t-q2"><span class="q-rail-dot">2</span><span class="q-rail-label">Practice and exams over time</span></a></li>
         <li><a href="#t-q3"><span class="q-rail-dot">3</span><span class="q-rail-label">Tutor or class: scores and time</span></a></li>
         <li><a href="#t-q5"><span class="q-rail-dot">5</span><span class="q-rail-label">How students and institutions respond</span></a></li>
+        <li><a href="#t-usage"><span class="q-rail-dot">A</span><span class="q-rail-label">Usage of AI in different countries</span></a></li>
       </ol>
     </div>
   </nav>
@@ -315,6 +317,62 @@
             <details class="chart-table"><summary>Data table</summary></details>
           </figure>
 
+          <div class="q-head" id="t-usage">
+            <p class="q-num">Usage over time</p>
+            <h3 class="q-title">Usage of AI in different countries</h3>
+            <p class="q-intro">We added this dataset to show how AI use differs across countries. WildChat-1M (Zhao et al., ICLR 2024) is a public collection of about one million real conversations with ChatGPT, gathered by the Allen Institute for AI between April 2023 and April 2024 from users who agreed to share them. Each conversation records when it took place and the user’s country, so we can follow daily use month by month, country by country. <a class="dataset-link" href="https://huggingface.co/datasets/allenai/WildChat-1M">Data ↗</a></p>
+          </div>
+
+          <div class="wc-block" id="trajectory">
+            <p class="wc-intro">Scroll to test, one country at a time, which users explain the rise and fall in daily use. Hover over the chart for exact values.</p>
+          <div class="scrolly">
+            <figure class="scrolly-graphic chart">
+              <p class="chart-meta"><span class="chart-kind">Usage logs · measured</span></p>
+              <h3 class="chart-title">Chatbot use fell in summer and in January, in almost every country</h3>
+              <p class="chart-sub">Average WildChat conversations per day, by month and by the user’s country.</p>
+              <div class="chart-body" data-chart="wildchat"></div>
+              <figcaption class="chart-source">Source: <a href="https://huggingface.co/datasets/allenai/WildChat-1M">WildChat-1M</a> (Zhao et al., ICLR 2024), counted with the Hugging Face dataset viewer, which indexes 778,131 of the 837,987 conversations. April 2023 starts on the 9th; the two days of April 2024 are not shown.</figcaption>
+            </figure>
+
+            <div class="scrolly-steps">
+              <div class="scrolly-step" data-step="0"><div>
+                <h4>The ups and downs</h4>
+                <p>All WildChat users: about 3,400 conversations a day in spring 2023, under 1,000 in January 2024.</p>
+                <p>Which countries drive these swings?</p>
+              </div></div>
+              <div class="scrolly-step" data-step="1"><div>
+                <h4>Is it the United States?</h4>
+                <p>The largest group: one conversation in five.</p>
+                <p>Lowest in January, highest in March 2024, but too small to explain the swings.</p>
+              </div></div>
+              <div class="scrolly-step" data-step="2"><div>
+                <h4>Is it Russia?</h4>
+                <p>The second largest group, with the same shape as the total: high in May, low in August and January.</p>
+              </div></div>
+              <div class="scrolly-step" data-step="3"><div>
+                <h4>Is it China?</h4>
+                <p>From about 680 a day in May to about 50 in January.</p>
+                <p>It explains the long decline, not the seasonal swings.</p>
+              </div></div>
+              <div class="scrolly-step" data-step="4"><div>
+                <h4>Is it Europe?</h4>
+                <p>Germany, the UK and France: about 3% of conversations each.</p>
+                <p>Their spikes are short and don’t repeat.</p>
+              </div></div>
+              <div class="scrolly-step" data-step="5"><div>
+                <h4>Is it everyone else?</h4>
+                <p>The other 190+ countries, such as Japan, Canada, India, Egypt, Singapore and Brazil, together follow the total closely, January low included.</p>
+              </div></div>
+              <div class="scrolly-step" data-step="6"><div>
+                <h4>All together</h4>
+                <p>No single country drives the total. The dips match school holidays in the northern hemisphere.</p>
+                <p>WildChat does not record who is a student, so this is a pattern, not proof.</p>
+              </div></div>
+            </div>
+          </div>
+            <details class="chart-table"><summary>Data table</summary><p class="chart-source">Average conversations per day. “Everyone else” is the other 190+ countries, such as Japan, Canada, India, Egypt, Singapore and Brazil.</p></details>
+          </div>
+
         </div>
       </div>
     </section>
@@ -325,6 +383,8 @@
   <script src="js/comparing-categories.js"></script>
   <script src="data/time-distributions.js"></script>
   <script src="js/time-distributions.js"></script>
+  <script src="data/wildchat-monthly.js"></script>
+  <script src="js/wildchat-scroll.js"></script>
   <script src="js/question-nav.js"></script>
 </body>
 </html>
